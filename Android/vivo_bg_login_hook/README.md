@@ -3,6 +3,11 @@
 适用于 **MaaPVZ Android 1.6.1 / MaaFwApp 0.2.3-alpha.113 / vivo 服务安全插件 7.8.9.0**
 （实测机：vivo V2505A，Android 16）。
 
+## Release 下载
+
+**[vivo 渠道服后台登录卡住解决方案 v1.0](https://github.com/54shs/MAAPVZ/releases/tag/vivo-bg-login-fix-v1.0)**
+（Release 同时附了 `vivo_bg_login_hook.apk`、`star_game_ref_v0.json` 和打包好的 zip）。
+
 ## 问题
 
 vivo 渠道下用 **前台模式** 启动游戏能秒登；切到 **后台模式**（MaaFw 虚拟屏）后，游戏只停在启动图，

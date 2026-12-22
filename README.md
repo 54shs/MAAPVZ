@@ -6,6 +6,13 @@
 
 基于图像识别技术的《植物大战僵尸2》自动化工具。
 
+> [!IMPORTANT]
+> **vivo 渠道服后台模式登录一直卡在启动图/加载条？**
+> 这是 vivo 联运 SDK 在后台虚拟屏里的兼容问题（不是 OCR、账号或渠道服选错）。
+> 下载 **[vivo 渠道服后台登录卡住解决方案（Release v1.0）](https://github.com/54shs/MAAPVZ/releases/tag/vivo-bg-login-fix-v1.0)**，
+> 或查看 [适配说明与源码](Android/vivo_bg_login_hook/README.md)。
+> 适用于 MaaPVZ Android 后台模式 + vivo 渠道服。
+
 ## 快速开始
 
 1. 在 [Release页面](https://github.com/Maa-Assistant-PVZ-The-best/MAAPVZ/releases/latest) 下载最新版本（暂不可用）；文件名带 `MXU` 的包使用 **[MXU](https://github.com/MaaXYZ/MXU)** 界面（Windows 解压后运行 `MaaPVZ.exe`），其余包使用 MFAAvalonia。
